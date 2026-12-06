@@ -6,7 +6,9 @@
 
 <p align="center">
   تحكّم في شاشتك من جوالك، على الآيفون والأندرويد.<br>
-  A remote control for your TV, on iPhone and Android.
+  A remote control for your TV, on iPhone and Android.<br><br>
+  <b>مجاني بالكامل، بلا إعلانات ولا اشتراكات.</b><br>
+  <b>Completely free: no ads, no subscriptions.</b>
 </p>
 
 ---

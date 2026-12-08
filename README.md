@@ -13,6 +13,9 @@
 
 ---
 
+> 📺 **لأفضل تجربة، ثبّت مشغّل [FROGI STREAM](https://github.com/UnlimitedLine/FrogiStream) على شاشتك:** يعمل الريموت معه بكامل مزاياه، من التحكم والكتابة والبحث إلى تسجيل الدخول من الجوال.<br>
+> **For the best experience, install the [FROGI STREAM](https://github.com/UnlimitedLine/FrogiStream) player on your TV:** the remote works with it fully, from control, typing and search to signing in from your phone.
+
 ## التحميل · Download
 
 | | الجهاز · Device | الملف · File |

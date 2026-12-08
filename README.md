@@ -11,6 +11,15 @@
   <b>Completely free, with no ads.</b>
 </p>
 
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/1_classic.jpg" width="190"><br>الريموت · Remote</td>
+    <td align="center"><img src="docs/screenshots/3_touchpad.jpg" width="190"><br>لوحة اللمس · Touchpad</td>
+    <td align="center"><img src="docs/screenshots/4_keyboard.jpg" width="190"><br>الكيبورد · Keyboard</td>
+    <td align="center"><img src="docs/screenshots/5_settings.jpg" width="190"><br>الإعدادات · Settings</td>
+  </tr>
+</table>
+
 ---
 
 > 📺 **لأفضل تجربة، ثبّت مشغّل [FROGI STREAM](https://github.com/UnlimitedLine/FrogiStream) على شاشتك:** يعمل الريموت معه بكامل مزاياه، من التحكم والكتابة والبحث إلى تسجيل الدخول من الجوال.<br>

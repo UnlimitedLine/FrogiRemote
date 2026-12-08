@@ -13,6 +13,9 @@
 
 ---
 
+> 📺 **للحصول على أفضل تجربة، حمّل مشغّل [FROGI Stream](https://unlimitedline.github.io/frogi-site/frogi-stream.apk) على شاشتك.** الريموت يشتغل معه بكل مميزاته: التحكم والكتابة والبحث من الجوال.<br>
+> **For the best experience, install the [FROGI Stream](https://unlimitedline.github.io/frogi-site/frogi-stream.apk) player on your TV.** The remote works with it at its fullest: control, typing and search from your phone.
+
 ## التحميل · Download
 
 | | الجهاز · Device | الملف · File |
